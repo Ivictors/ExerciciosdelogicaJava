@@ -57,3 +57,16 @@ algoritmos de entrada/saída.
 Este é um repositório de estudos, não uma aplicação de produção. O valor está
 na progressão dos exercícios e na comparação entre soluções simples para
 problemas de lógica.
+
+## Padrão de documentação e configuração
+
+Este repositório existe para organizar exercícios de lógica de programação em Java. O README acima apresenta o escopo, a arquitetura e as tecnologias específicas do projeto; esta seção padroniza o ponto de entrada para quem deseja reproduzi-lo localmente.
+
+### Clonar e configurar
+
+~~~powershell
+git clone https://github.com/Ivictors/ExerciciosdelogicaJava.git
+cd ExerciciosdelogicaJava
+~~~
+
+Consulte os pré-requisitos e comandos de execução descritos neste README antes de iniciar. Use variáveis de ambiente, arquivos locais ignorados pelo Git e serviços de desenvolvimento para credenciais; não substitua placeholders por segredos no README e não versione chaves, tokens ou senhas.
